@@ -94,6 +94,10 @@ config/sites.example.yml  # documented example
   ci.yml        # tests + lint on push/PR
 ```
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks and the rate-limit rules.
+
 ## License
 
 [MIT](LICENSE) © 2026 Renderbit Technologies
