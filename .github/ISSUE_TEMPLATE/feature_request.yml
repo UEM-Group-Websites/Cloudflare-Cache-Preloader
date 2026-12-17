@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a new feature, config option or site.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the need, not only the fix you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: How it might work. For a new config option, include an example from sites.yml.
+    validations:
+      required: true
+  - type: textarea
+    id: load
+    attributes:
+      label: Effect on request rate or run time
+      description: Would this send more requests to the sites, or make runs longer? The sites run Wordfence, which blocks IPs over about 240 requests a minute.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you considered
