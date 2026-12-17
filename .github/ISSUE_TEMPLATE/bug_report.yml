@@ -1,0 +1,56 @@
+name: Bug report
+description: Something in the preloader or its workflows doesn't work as expected.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. For security issues, don't use this form: see [SECURITY.md](https://github.com/UEM-Group-Websites/Cloudflare-Cache-Preloader/blob/main/SECURITY.md).
+        Please remove tokens, cookies and other secrets from anything you paste.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Scheduled GitHub Actions run
+        - Manual workflow_dispatch run
+        - Local run
+        - CI (tests or lint)
+    validations:
+      required: true
+  - type: input
+    id: run-link
+    attributes:
+      label: Workflow run link
+      description: If it happened in GitHub Actions.
+      placeholder: https://github.com/UEM-Group-Websites/Cloudflare-Cache-Preloader/actions/runs/...
+  - type: input
+    id: site
+    attributes:
+      label: Site
+      description: The site name from config/sites.yml, if one site is affected.
+      placeholder: IEM Website
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and steps to reproduce
+      description: For local runs, the full command, e.g. `uv run python -m preloader --config config/sites.yml --site "IEM Website" --max-urls 20 -v`.
+      render: shell
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or run summary
+      description: The relevant log lines or the cf-cache-status summary table.
+      render: text
+  - type: input
+    id: commit
+    attributes:
+      label: Commit
+      description: The commit SHA you ran, if not the latest main.
