@@ -98,6 +98,10 @@ config/sites.example.yml  # documented example
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks and the rate-limit rules.
 
+## Security
+
+Please report vulnerabilities privately. See [SECURITY.md](SECURITY.md).
+
 ## License
 
 [MIT](LICENSE) © 2026 Renderbit Technologies
