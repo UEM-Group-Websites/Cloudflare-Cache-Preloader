@@ -1,5 +1,16 @@
 # Cloudflare Cache Preloader
 
+[![CI](https://github.com/UEM-Group-Websites/Cloudflare-Cache-Preloader/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/UEM-Group-Websites/Cloudflare-Cache-Preloader/actions/workflows/ci.yml)
+[![Cloudflare Cache Preload](https://github.com/UEM-Group-Websites/Cloudflare-Cache-Preloader/actions/workflows/preload.yml/badge.svg?branch=main)](https://github.com/UEM-Group-Websites/Cloudflare-Cache-Preloader/actions/workflows/preload.yml)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
+[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
+[![HTTPX](https://img.shields.io/badge/httpx-HTTP%2F2-1F6FEB)](https://www.python-httpx.org/)
+[![Pydantic v2](https://img.shields.io/badge/pydantic-v2-E92063?logo=pydantic&logoColor=white)](https://docs.pydantic.dev/)
+[![Playwright (optional)](https://img.shields.io/badge/playwright-optional-2EAD33?logo=playwright&logoColor=white)](https://playwright.dev/python/)
+[![pytest](https://img.shields.io/badge/tested%20with-pytest-0A9EDC?logo=pytest&logoColor=white)](https://docs.pytest.org/)
+[![Cloudflare](https://img.shields.io/badge/Cloudflare-edge%20cache-F38020?logo=cloudflare&logoColor=white)](https://www.cloudflare.com/)
+
 Pre-warms the Cloudflare edge cache by walking each site's sitemap and fetching every URL with browser-like headers, on a schedule, from GitHub Actions. Publishes a per-site summary (URLs scanned, `cf-cache-status` breakdown, errors) to the GitHub Actions run summary.
 
 ## How it works
