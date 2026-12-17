@@ -96,7 +96,7 @@ config/sites.example.yml  # documented example
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks and the rate-limit rules.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks and the rate-limit rules. Everyone taking part agrees to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Security
 
