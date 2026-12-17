@@ -10,6 +10,7 @@
 [![Playwright (optional)](https://img.shields.io/badge/playwright-optional-2EAD33?logo=playwright&logoColor=white)](https://playwright.dev/python/)
 [![pytest](https://img.shields.io/badge/tested%20with-pytest-0A9EDC?logo=pytest&logoColor=white)](https://docs.pytest.org/)
 [![Cloudflare](https://img.shields.io/badge/Cloudflare-edge%20cache-F38020?logo=cloudflare&logoColor=white)](https://www.cloudflare.com/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Pre-warms the Cloudflare edge cache by walking each site's sitemap and fetching every URL with browser-like headers, on a schedule, from GitHub Actions. Publishes a per-site summary (URLs scanned, `cf-cache-status` breakdown, errors) to the GitHub Actions run summary.
 
@@ -92,3 +93,7 @@ config/sites.example.yml  # documented example
   preload.yml   # scheduled cron job
   ci.yml        # tests + lint on push/PR
 ```
+
+## License
+
+[MIT](LICENSE) © 2026 Renderbit Technologies

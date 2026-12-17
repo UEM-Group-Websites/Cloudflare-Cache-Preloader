@@ -3,6 +3,8 @@ name = "cloudflare-cache-preloader"
 version = "0.1.0"
 description = "Pre-warm Cloudflare edge cache by fetching all sitemap URLs for configured sites."
 requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
 dependencies = [
     "httpx[http2]>=0.28.1",
     "defusedxml>=0.7.1",
