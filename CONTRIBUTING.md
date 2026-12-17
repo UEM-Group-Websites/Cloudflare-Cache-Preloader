@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping out. This guide covers setup, checks and the rules that keep the preloader from hurting the sites it warms.
+Thanks for helping out. Please follow our [Code of Conduct](CODE_OF_CONDUCT.md). This guide covers setup, checks and the rules that keep the preloader from hurting the sites it warms.
 
 ## Setup
 
